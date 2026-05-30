@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="460,96" idnum="5" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <graph id="n0" name="bg_up" xy="0,0" size="460,96" type="rect" lineSize="1" lineColor="#ff5b6470" fillColor="#ff202734">
+      <gearDisplay controller="button" pages="0"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <graph id="n1" name="bg_down" xy="0,0" size="460,96" type="rect" lineSize="1" lineColor="#ff74a9df" fillColor="#ff243246">
+      <gearDisplay controller="button" pages="1,3"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <graph id="n2" name="bg_over" xy="0,0" size="460,96" type="rect" lineSize="1" lineColor="#ff74a9df" fillColor="#ff202f40">
+      <gearDisplay controller="button" pages="2"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n3" name="title" xy="24,14" size="300,30" fontSize="24" color="#ffffffff" autoSize="none" singleLine="true" text="测试"/>
+    <text id="n4" name="subtitle" xy="24,52" size="360,26" fontSize="18" color="#ff9fb3c8" autoSize="none" singleLine="true" text="测试"/>
+  </displayList>
+  <Button/>
+</component>

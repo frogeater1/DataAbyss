@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="760,44" idnum="3" extention="ProgressBar">
+  <displayList>
+    <graph id="n0" name="track" xy="0,0" size="760,44" type="rect" lineSize="1" lineColor="#ff5b6470" fillColor="#ff303847">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <graph id="n1" name="bar" xy="2,2" size="520,40" type="rect" lineSize="0" fillColor="#ff4a90d9">
+      <relation target="" sidePair="height-height"/>
+    </graph>
+    <text id="n2" name="title" xy="0,0" size="760,44" fontSize="22" color="#ffffffff" align="center" vAlign="middle" autoSize="none" singleLine="true" text="">
+      <relation target="" sidePair="width-width,height-height"/>
+    </text>
+  </displayList>
+  <ProgressBar titleType="percent" value="68" max="100"/>
+</component>

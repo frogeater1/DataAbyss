@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1920,1080">
+  <displayList>
+    <component id="n0_rtsg" name="start" src="rtsg2" fileName="components/Button1.xml" xy="791,317">
+      <Button title="开始游戏"/>
+    </component>
+    <text id="n1_rtsg" name="test" xy="694,631" size="591,353" fontSize="12" autoSize="none" text=""/>
+  </displayList>
+</component>

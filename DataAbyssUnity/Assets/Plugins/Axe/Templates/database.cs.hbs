@@ -1,0 +1,20 @@
+﻿#if UNITY_EDITOR
+namespace {{{namespace}}}
+{
+    public static partial class {{{class}}}
+    {
+        {{#each fields}}
+        public static {{{type}}} {{{name}}};
+        {{/each}}
+
+        public static void LoadAll()
+        {
+            {{#each fields}}
+            {{{name}}} = Load<{{{type}}}>("{{{name}}}");
+            {{/each}}
+        }
+
+        public static partial T Load<T>(string name);
+    }
+}
+#endif

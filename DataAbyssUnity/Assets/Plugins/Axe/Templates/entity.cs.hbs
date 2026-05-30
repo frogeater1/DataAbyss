@@ -1,0 +1,26 @@
+using System;
+using System.Collections.Generic;
+{{#each using}}
+using {{{.}}};
+{{/each}}
+namespace {{{namespace}}}
+{
+    [Serializable]
+    public partial {{{struct}}} {{{class}}}
+    {
+        {{#each fields}}
+        {{{attribute}}}
+        public {{{type}}} {{{name}}};
+        {{/each}}
+
+        {{#if copy}}
+        public {{{class}}} CopyTo({{{class}}} _target)
+        {
+            {{#fields}}
+            _target.{{{name}}} = {{{name}}};
+            {{/fields}}
+            return _target;
+        }
+        {{/if}}
+    }
+}

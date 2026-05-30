@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="1920,1080">
+  <controller name="Page" pages="0,Main,1,破译室" selected="1"/>
+  <displayList>
+    <component id="n0_rtsg" name="破译室" src="rtsg2" fileName="components/Button1.xml" xy="85,217">
+      <gearDisplay controller="Page" pages="0"/>
+      <Button title="破译室" controller="Page" page="1"/>
+    </component>
+    <component id="n1_rtsg" name="背包栏" src="rtsg2" fileName="components/Button1.xml" xy="85,347">
+      <gearDisplay controller="Page" pages="0"/>
+      <Button title="背包栏"/>
+    </component>
+    <component id="n2_rtsg" name="势力" src="rtsg2" fileName="components/Button1.xml" xy="85,477">
+      <gearDisplay controller="Page" pages="0"/>
+      <Button title="势力"/>
+    </component>
+    <component id="n3_rtsg" name="情报板" src="rtsg2" fileName="components/Button1.xml" xy="409,217">
+      <gearDisplay controller="Page" pages="0"/>
+      <Button title="情报板"/>
+    </component>
+    <component id="n4_rtsg" name="通讯簿" src="rtsg2" fileName="components/Button1.xml" xy="409,347">
+      <gearDisplay controller="Page" pages="0"/>
+      <Button title="通讯簿"/>
+    </component>
+    <component id="n5_rtsg" name="任务板" src="rtsg2" fileName="components/Button1.xml" xy="409,477">
+      <gearDisplay controller="Page" pages="0"/>
+      <Button title="任务板"/>
+    </component>
+    <component id="n6_rtsg" name="商店" src="rtsg2" fileName="components/Button1.xml" xy="85,607">
+      <gearDisplay controller="Page" pages="0"/>
+      <Button title="商店"/>
+    </component>
+    <component id="n7_rtsg" name="设备" src="rtsg2" fileName="components/Button1.xml" xy="409,607">
+      <gearDisplay controller="Page" pages="0"/>
+      <Button title="设备"/>
+    </component>
+    <graph id="n8_rtsg" name="decryptRoomBg" xy="0,-1" size="1920,1080" type="rect" lineSize="0" fillColor="#ff111722">
+      <gearDisplay controller="Page" pages="1"/>
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <graph id="n9_rtsg" name="decryptListPanel" xy="72,96" size="520,888" type="rect" lineColor="#ff4e5b68" fillColor="#ff18202b" corner="8">
+      <gearDisplay controller="Page" pages="1"/>
+    </graph>
+    <list id="n10_rtsg" name="decryptList" xy="102,126" size="460,828" layout="singleColumn" overflow="scroll" lineGap="12" defaultItem="ui://wgi0m31zrtsg4" autoClearItems="true">
+      <gearDisplay controller="Page" pages="1"/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+      <item/>
+    </list>
+    <component id="n11_rtsg" name="decryptAction1" src="rtsg2" fileName="components/Button1.xml" xy="704,128" size="300,100">
+      <gearDisplay controller="Page" pages="1"/>
+      <Button title="按钮1"/>
+    </component>
+    <component id="n12_rtsg" name="decryptAction2" src="rtsg2" fileName="components/Button1.xml" xy="1074,128">
+      <gearDisplay controller="Page" pages="1"/>
+      <Button title="按钮2"/>
+    </component>
+    <component id="n13_rtsg" name="decryptAction3" src="rtsg2" fileName="components/Button1.xml" xy="1444,128">
+      <gearDisplay controller="Page" pages="1"/>
+      <Button title="按钮3"/>
+    </component>
+    <component id="n14_rtsg" name="decryptAction4" src="rtsg2" fileName="components/Button1.xml" xy="886,274">
+      <gearDisplay controller="Page" pages="1"/>
+      <Button title="按钮4"/>
+    </component>
+    <component id="n15_rtsg" name="decryptAction5" src="rtsg2" fileName="components/Button1.xml" xy="1256,274">
+      <gearDisplay controller="Page" pages="1"/>
+      <Button title="按钮5"/>
+    </component>
+    <graph id="n16_rtsg" name="decryptDetailPanel" xy="654,520" size="1138,420" type="rect" lineColor="#ff4e5b68" fillColor="#ff18202b" corner="8">
+      <gearDisplay controller="Page" pages="1"/>
+    </graph>
+    <text id="n17_rtsg" name="decryptInfo1" xy="704,572" size="1038,44" fontSize="30" color="#ffffff" autoSize="none" text="测试">
+      <gearDisplay controller="Page" pages="1"/>
+    </text>
+    <text id="n18_rtsg" name="decryptInfo2" xy="709,633" size="1038,44" fontSize="30" color="#ffffff" autoSize="none" text="测试">
+      <gearDisplay controller="Page" pages="1"/>
+    </text>
+    <text id="n19_rtsg" name="decryptInfo3" xy="704,704" size="1038,44" fontSize="30" color="#ffffff" autoSize="none" text="测试">
+      <gearDisplay controller="Page" pages="1"/>
+    </text>
+    <text id="n20_rtsg" name="remainingTimeLabel" xy="704,804" size="160,44" fontSize="28" color="#9fb3c8" vAlign="middle" autoSize="none" text="剩余时间">
+      <gearDisplay controller="Page" pages="1"/>
+    </text>
+    <component id="n21_rtsg" name="remainingTimeProgress" src="rtsg5" fileName="components/RemainingTimeProgress.xml" xy="884,804">
+      <gearDisplay controller="Page" pages="1"/>
+      <ProgressBar max="100"/>
+    </component>
+  </displayList>
+</component>

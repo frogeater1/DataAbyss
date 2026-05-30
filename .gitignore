@@ -1,0 +1,50 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.vs/
+.vscode/
+.idea/
+*.user
+*.userprefs
+*.suo
+*.tmp
+
+# Unity generated files and caches
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# Unity generated project files
+*.csproj
+*.sln
+*.sln.DotSettings
+*.pidb
+*.booproj
+*.svd
+
+# Unity crash and profiler output
+sysinfo.txt
+*.stackdump
+
+# Unity local save/debug output
+DataAbyssUnity/Assets/SavedData.json
+DataAbyssUnity/Assets/SavedData.json.meta
+
+# FairyGUI generated workspace cache
+.objs/
+
+# Excel temporary lock files
+~$*.xls
+~$*.xlsx
+~$*.xlsm
+
+# NuGet local package archives
+*.nupkg

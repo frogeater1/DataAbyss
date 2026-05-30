@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<component size="300,100" pivot="0.5,0.5" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver" selected="0"/>
+  <displayList>
+    <graph id="n3_rtsg" name="n3" xy="0,0" size="300,100" type="rect" lineSize="0">
+      <relation target="" sidePair="width-width,height-height"/>
+    </graph>
+    <text id="n4_rtsg" name="title" xy="0,0" size="300,100" fontSize="50" align="center" vAlign="middle" autoSize="none" text="测试"/>
+  </displayList>
+  <Button downEffect="scale" downEffectValue="0.8"/>
+</component>

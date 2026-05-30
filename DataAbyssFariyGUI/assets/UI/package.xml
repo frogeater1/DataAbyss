@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<packageDescription id="wgi0m31z">
+  <resources>
+    <component id="fyp90" name="Main.xml" path="/" exported="true"/>
+    <component id="rtsg1" name="Launcher.xml" path="/" exported="true"/>
+    <component id="rtsg2" name="Button1.xml" path="/components/"/>
+    <component id="rtsg3" name="Curtain.xml" path="/" exported="true"/>
+    <component id="rtsg4" name="DecryptListItem.xml" path="/components/" exported="true"/>
+    <component id="rtsg5" name="RemainingTimeProgress.xml" path="/components/" exported="true"/>
+  </resources>
+  <publish name="" genCode="true"/>
+</packageDescription>
